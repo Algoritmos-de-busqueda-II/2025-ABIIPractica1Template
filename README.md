@@ -1,11 +1,20 @@
 
 # Práctica Obligatoria 1: El Parque de Conservación Humana
 
+> **Material docente en abierto de la Universidad Rey Juan Carlos**
+>
+> - **Asignatura:** Algoritmos de Búsqueda II — Grado en Inteligencia Artificial (URJC), curso 2026-2027
+> - **Autores:** Sergio Cavero Díaz, José Manuel Colmenar Verdugo, Eduardo García Pardo, Javier Yuste Moure
+> - **Fecha:** diciembre de 2026
+> - **Depósito:** BURJC Digital, https://hdl.handle.net/10115/544177 , y Software Heritage
+> - **Licencia:** MIT (véase el fichero `LICENSE`)
+
+
 > Este enunciado ha sido elaborado a partir del enunciado oficial colgado en el Aula Virtual de la asignatura. En caso de
 > duda, prevalecerá el enunciado oficial.
 
 ## Información de la Asignatura
-**Algoritmos de Búsqueda II** — Curso 2025/2026  
+**Algoritmos de Búsqueda II** — Curso 2026/2027  
 **Grado en Inteligencia Artificial** — Universidad Rey Juan Carlos
 
 ## Objetivo
